@@ -14,7 +14,6 @@ An end-to-end sales analysis of **10,000 e-commerce orders (2021–2024)** acros
 - [Key Insights](#-key-insights)
 - [Tools & Skills Used](#-tools--skills-used)
 - [How to Use](#-how-to-use)
-- [Author](#-author)
 
 ---
 
@@ -101,7 +100,7 @@ The goal of this project is to analyse the sales performance and profitability o
 The **Global E-Commerce Sales & Profitability** dashboard combines 7 charts with 5 slicers so the whole view updates when a filter is clicked.
 
 <!-- Add your dashboard screenshot below -->
-![Dashboard Preview]("e-commerce-excel.png")
+![Dashboard Preview]("")
 
 ---
 
