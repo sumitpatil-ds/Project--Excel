@@ -101,7 +101,7 @@ The goal of this project is to analyse the sales performance and profitability o
 The **Global E-Commerce Sales & Profitability** dashboard combines 7 charts with 5 slicers so the whole view updates when a filter is clicked.
 
 <!-- Add your dashboard screenshot below -->
-![Dashboard Preview]("C:\Users\Asus\OneDrive\Pictures\e-commerce-excel.png")
+![Dashboard Preview]("e-commerce-excel.png")
 
 ---
 
